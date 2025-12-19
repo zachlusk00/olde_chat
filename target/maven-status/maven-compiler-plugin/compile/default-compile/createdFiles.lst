@@ -1,0 +1,7 @@
+network\olde\olde_chat\commands\PrefixCommand.class
+network\olde\olde_chat\handlers\AutoBroadcastHandler.class
+network\olde\olde_chat\listeners\JoinLeaveListener.class
+network\olde\olde_chat\commands\RankCommand.class
+network\olde\olde_chat\listeners\PlayerChatListener.class
+network\olde\olde_chat\handlers\AutoBroadcastHandler$1.class
+network\olde\olde_chat\OldeChat.class

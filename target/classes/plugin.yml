@@ -1,0 +1,23 @@
+name: olde_chat
+version: '1.0'
+main: network.olde.olde_chat.OldeChat
+api-version: '1.21'
+authors: [ Luminyl ]
+description: Chat Framework for OldeMC
+website: https://www.google.com
+commands:
+  prefix:
+    description: Retrieves LuckPerms Prefix
+    usage: /prefix
+    permission: oldechat.prefix
+  rank:
+    description: Retrieves LuckPerms Group
+    usage: /rank
+    permission: oldechat.rank
+permissions:
+  oldechat.prefix:
+    description: This permission is for the /prefix command
+    default: op
+  oldechat.rank:
+    description: This permission is for the /rank command
+    default: op
